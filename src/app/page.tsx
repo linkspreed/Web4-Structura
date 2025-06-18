@@ -71,20 +71,20 @@ export default function StructuraPage() {
   useEffect(() => {
     setIsClient(true);
     // Load from localStorage if available
-    const savedCategories = localStorage.getItem('structuraCategories');
+    const savedCategories = localStorage.getItem('web4StructuraCategories');
     if (savedCategories) {
       try {
         setCategories(JSON.parse(savedCategories));
       } catch (e) {
         console.error("Failed to parse categories from localStorage", e);
-        localStorage.removeItem('structuraCategories'); // Clear corrupted data
+        localStorage.removeItem('web4StructuraCategories'); // Clear corrupted data
       }
     }
   }, []);
 
   useEffect(() => {
     if (isClient) {
-      localStorage.setItem('structuraCategories', JSON.stringify(categories));
+      localStorage.setItem('web4StructuraCategories', JSON.stringify(categories));
     }
   }, [categories, isClient]);
 
@@ -169,13 +169,13 @@ export default function StructuraPage() {
   return (
     <>
       <Head>
-        <title>Structura - Category Management</title>
+        <title>Web4 Structura - Category Management</title>
       </Head>
       <div className="flex flex-col h-screen bg-background font-body antialiased">
         <header className="p-4 border-b border-border shadow-sm bg-card sticky top-0 z-10">
           <div className="container mx-auto flex items-center justify-between">
             <h1 className="text-3xl font-headline font-bold text-gradient-primary">
-              Structura
+              Web4 Structura
             </h1>
             <FileControls categories={categories} onLoadCategories={handleLoadCategories} />
           </div>

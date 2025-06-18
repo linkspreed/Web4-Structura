@@ -22,14 +22,14 @@ export function exportCategories(nodes: CategoryNode[], format: ExportFormat): {
   if (format === 'json') {
     return {
       content: JSON.stringify(nodes, null, 2),
-      filename: `structura_export_${timestamp}.json`,
+      filename: `web4_structura_export_${timestamp}.json`,
       contentType: 'application/json;charset=utf-8;',
     };
   } else { // txt
     const txtContent = nodes.map(node => formatCategoryToTxt(node)).join('\n');
     return {
       content: txtContent,
-      filename: `structura_export_${timestamp}.txt`,
+      filename: `web4_structura_export_${timestamp}.txt`,
       contentType: 'text/plain;charset=utf-8;',
     };
   }

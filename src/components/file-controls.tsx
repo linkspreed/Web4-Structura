@@ -42,7 +42,7 @@ const FileControls: React.FC<FileControlsProps> = ({ categories, onLoadCategorie
           }
         } catch (error) {
           console.error("Failed to load file:", error);
-          toast({ title: "Load Error", description: "Failed to parse file. Ensure it's a valid Structura JSON file.", variant: "destructive" });
+          toast({ title: "Load Error", description: "Failed to parse file. Ensure it's a valid Web4 Structura JSON file.", variant: "destructive" });
         }
       };
       reader.readAsText(file);

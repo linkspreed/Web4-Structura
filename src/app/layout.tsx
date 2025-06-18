@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Structura',
+  title: 'Web4 Structura',
   description: 'Visualize and manage hierarchical category structures.',
 };
 
